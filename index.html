@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trongsap Shoe Center - Premium Footwear</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="brand">
+      <img class="brand-logo" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=150" alt="Trongsap Shoe Logo">
+      <span class="brand-title" data-i18n="brand">Trongsap Shoe Center</span>
+    </div>
+
+    <div class="language-picker">
+      <label for="lang-select">🌐 <span data-i18n="langLabel">Language:</span></label>
+      <select id="lang-select" onchange="changeLanguage(this.value)">
+        <option value="en">English</option>
+        <option value="dz">Dzongkha (རྫོང་ཁ)</option>
+        <option value="hi">Hindi (हिंदी)</option>
+        <option value="es">Spanish (Español)</option>
+        <option value="fr">French (Français)</option>
+      </select>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+    <section class="hero">
+      <div class="hero-img-container">
+        <img class="hero-profile-img" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" alt="Featured Shoes">
+      </div>
+      <h1 data-i18n="heroTitle">Step Into Comfort & Durability</h1>
+      <p data-i18n="heroDesc">Welcome to Trongsap Shoe Center. Your premier destination for high-quality leather footwear, sturdy work boots, waterproof gumboots and stylish everyday shoes.</p>
+      <a href="#collections" class="cta-btn" data-i18n="ctaBtn">Explore Collections</a>
+    </section>
+
+    <h2 id="collections" class="section-title" data-i18n="sectionTitle">Featured Categories</h2>
+    
+    <section class="grid">
+      <article class="card">
+        <img class="card-img" src="https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?w=500" alt="Leather Footwear">
+        <div class="card-body">
+          <h3 data-i18n="cat1Title">Leather Footwear</h3>
+          <p data-i18n="cat1Desc">Handcrafted genuine leather shoes built for comfort, formal events and long-lasting durability.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="card-img" src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=500" alt="Rainboots">
+        <div class="card-body">
+          <h3 data-i18n="cat2Title">All-Weather Boots</h3>
+          <p data-i18n="cat2Desc">Heavy-duty, waterproof boots designed for tough mountain terrains, muddy trails and wet seasons.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="card-img" src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=500" alt="Casual Shoes">
+        <div class="card-body">
+          <h3 data-i18n="cat3Title">Casual & Daily Wear</h3>
+          <p data-i18n="cat3Desc">Lightweight sneakers and breathable everyday shoes designed for maximum ergonomic support.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="card-img" src="https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?w=500" alt="Safety Boots">
+        <div class="card-body">
+          <h3 data-i18n="cat4Title">Safety & Work Boots</h3>
+          <p data-i18n="cat4Desc">Reinforced steel-toe safety footwear engineered to keep workers secure on demanding job sites.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="info-banner">
+      <div class="info-item">
+        <h4 data-i18n="info1Title">High Quality Material</h4>
+        <p data-i18n="info1Desc">100% Verified Footwear Stock</p>
+      </div>
+      <div class="info-item">
+        <h4 data-i18n="info2Title">All Sizes Available</h4>
+        <p data-i18n="info2Desc">Men's, Women's & Kids' Footwear</p>
+      </div>
+      <div class="info-item">
+        <h4 data-i18n="info3Title">Visit Our Store</h4>
+        <p data-i18n="info3Desc">Open 9:00 AM - 8:00 PM in Gelephu main town</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p data-i18n="footerText">&copy; 2026 Trongsap Shoe Center. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
